@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flashcard Drill Shuffle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Flashcard Drill Shuffle</h1>
+    <p>Write cards as <code>question|answer</code>, one per line.</p>
+
+    <textarea id="bulk" rows="8">HTML stands for?|HyperText Markup Language
+CSS controls what?|Style and layout
+JS runs where?|In the browser and elsewhere</textarea>
+
+    <div class="buttons">
+      <button id="load">load cards</button>
+      <button id="next">next card</button>
+      <button id="show">show answer</button>
+      <button id="known">mark known</button>
+    </div>
+
+    <section class="view">
+      <h2 id="question">No card loaded yet</h2>
+      <p id="answer">answer hidden</p>
+    </section>
+
+    <p id="stats">Known: 0 | Left: 0</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
