@@ -12,3 +12,5 @@ A browser flashcard drill tool.
 ## Run
 
 Open `index.html` in your browser.
+
+Review burst seed PR (2026-02-27).
